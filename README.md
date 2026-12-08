@@ -1,2 +1,3 @@
 # Scratch
-trash repo for testing repo actions
+
+This is a throwaway repository for testing repository actions
