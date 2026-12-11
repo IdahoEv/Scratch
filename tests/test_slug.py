@@ -14,6 +14,8 @@ def test_hello_world():
         ("  Hi!  ", "hi"),
         ("Café Ünïcode", "caf-n-code"),
         ("Python 3.12", "python-3-12"),
+        ("\u0130stanbul", "stanbul"),
+        ("\u212aelvin", "elvin"),
         ("", ""),
         ("!!!", ""),
     ],
