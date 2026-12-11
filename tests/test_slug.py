@@ -18,6 +18,8 @@ def test_hello_world():
         ("!!! ---", ""),
         ("café au lait", "caf-au-lait"),
         ("१२३", ""),
+        ("İstanbul", "stanbul"),
+        ("\u212a", ""),
     ],
 )
 def test_slugify_cases(text, expected):
