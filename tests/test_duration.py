@@ -40,6 +40,10 @@ def test_parse_duration_valid(text, expected):
         "1hh",
         "1h 30m",
         "abc",
+        "١٢s",
+        "１h",
+        90,
+        None,
     ],
 )
 def test_parse_duration_invalid(text):
