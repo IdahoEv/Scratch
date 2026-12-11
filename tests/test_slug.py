@@ -13,6 +13,14 @@ def test_slugify_collapses_separator_runs():
     assert slugify("a  --  b!!c") == "a-b-c"
 
 
+def test_slugify_keeps_digits():
+    assert slugify("Version 2 Beta 10") == "version-2-beta-10"
+
+
+def test_slugify_treats_underscore_and_whitespace_as_separators():
+    assert slugify("foo_bar\tbaz") == "foo-bar-baz"
+
+
 def test_slugify_strips_leading_and_trailing_separators():
     assert slugify("  --Hello, World!--  ") == "hello-world"
 
