@@ -21,6 +21,10 @@ def test_slugify_treats_underscore_and_whitespace_as_separators():
     assert slugify("foo_bar\tbaz") == "foo-bar-baz"
 
 
+def test_slugify_treats_non_ascii_letters_as_separators():
+    assert slugify("café au lait") == "caf-au-lait"
+
+
 def test_slugify_strips_leading_and_trailing_separators():
     assert slugify("  --Hello, World!--  ") == "hello-world"
 
