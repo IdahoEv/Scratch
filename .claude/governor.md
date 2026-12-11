@@ -1,20 +1,23 @@
 # Governor context
 
-**Project:** <name> — <one line on what it is>
-**People:** <who works on it>
-**Primary worktree:** <path — the one a governor session stays in>
+**Project:** Scratch — Throwaway project for testing fovea  workflow
+**People:** Evan Dorn
+**Primary worktree:** /Users/Shared/Scratch/main
 
 ## Key documents
-- `docs/...` — <what it is>
-- <tracker URL>
-- <wiki/Notion/Confluence URL>
+
+- `docs/...` — No particular docs unless that's what we are testing
+- <https://github.com/IdahoEv/Scratch/issues>
 
 ## Repositories
-- **<this repo>** — <role>
-- **<sibling>** — <role>
+
+- <https://github.com/IdahoEv/Scratch>
+<https://github.com/IdahoEv/Fovea>
 
 ## Adjacent systems
-- **<system>** — <how it relates>
+
+- No adjacent systems
 
 ## Standing responsibilities
-- <anything specific to this project's planning discipline>
+
+- Complete tickets quickly to finish tests quickly, but be sure to use the entire Fovea workflow specified - start -> plan -> wip -> local review -> pr -> remote review -> merge -> finalize (or land instead of merge + finalize)
