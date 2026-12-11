@@ -19,3 +19,7 @@ def test_all_punctuation_returns_empty():
 
 def test_non_ascii_letters_are_separators():
     assert slugify("Café au lait") == "caf-au-lait"
+
+
+def test_non_ascii_that_lowercases_to_ascii_is_a_separator():
+    assert slugify("aKb") == "a-b"
