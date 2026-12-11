@@ -15,3 +15,7 @@ def test_empty_input_returns_empty():
 
 def test_all_punctuation_returns_empty():
     assert slugify("!?*&") == ""
+
+
+def test_non_ascii_letters_are_separators():
+    assert slugify("Café au lait") == "caf-au-lait"
