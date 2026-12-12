@@ -43,6 +43,7 @@ def test_ignores_surrounding_whitespace():
         "-90s",
         "90 s",
         "90sec",
+        "١٢s",
     ],
 )
 def test_rejects_invalid_input(text):
