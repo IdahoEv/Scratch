@@ -51,6 +51,8 @@ def test_valid_durations(text, expected):
         "-5m",
         "abc",
         "1h 30m",
+        "٩٠s",
+        "١h",
     ],
 )
 def test_invalid_durations_raise(text):
