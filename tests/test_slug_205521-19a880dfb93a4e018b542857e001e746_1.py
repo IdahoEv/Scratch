@@ -27,3 +27,8 @@ def test_empty_and_punctuation_only():
 
 def test_non_ascii_letters_are_separators():
     assert slugify("café au lait") == "caf-au-lait"
+
+
+def test_case_folding_non_ascii_are_separators():
+    assert slugify("\u0130") == ""
+    assert slugify("\u212a") == ""
