@@ -56,6 +56,9 @@ def test_ignores_surrounding_whitespace():
         "2d",
         "1h30m15",
         "١٢s",
+        None,
+        90,
+        b"90s",
     ],
 )
 def test_rejects_invalid_input(text):
