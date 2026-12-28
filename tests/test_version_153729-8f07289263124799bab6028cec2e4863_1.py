@@ -36,9 +36,13 @@ def test_numeric_components_compare_as_integers():
     assert compare_versions("01.02", "1.2") == 0
 
 
+def test_unicode_decimal_digits_compare_as_integers():
+    assert compare_versions("١.٢", "1.2") == 0
+
+
 @pytest.mark.parametrize(
     "version",
-    ["", "1..2", "1.2.", ".1.2", "1.a.2", "-1.2", "1.2.-3", "1. 2", "1.2.x"],
+    ["", "1..2", "1.2.", ".1.2", "1.a.2", "-1.2", "1.2.-3", "1. 2", "1.2.x", "1.²"],
 )
 def test_invalid_components_raise_value_error(version):
     with pytest.raises(ValueError):

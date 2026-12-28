@@ -3,7 +3,7 @@ def _parse(version: str) -> list[int]:
         raise ValueError(f"version must be a string, got {type(version).__name__}")
     components = []
     for part in version.split("."):
-        if not part or not part.isascii() or not part.isdigit():
+        if not part.isdecimal():
             raise ValueError(f"invalid version component: {part!r}")
         components.append(int(part))
     return components
