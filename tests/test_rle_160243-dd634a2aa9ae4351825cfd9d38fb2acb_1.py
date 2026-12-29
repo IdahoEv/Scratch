@@ -14,3 +14,11 @@ encode = _MODULE.encode
 
 def test_encode_aaabbc():
     assert encode("aaabbc") == [("a", 3), ("b", 2), ("c", 1)]
+
+
+def test_encode_empty():
+    assert encode("") == []
+
+
+def test_encode_is_case_sensitive():
+    assert encode("aaAAa") == [("a", 2), ("A", 2), ("a", 1)]
